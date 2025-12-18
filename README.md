@@ -18,8 +18,8 @@ A simple todo list REST API built with FastAPI and PostgreSQL.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd FASTAPI_todolist_day1
+git clone https://github.com/priyanshi496/fastapi-todo-app.git
+cd fastapi-todo-app
 ```
 
 2. Install dependencies:
