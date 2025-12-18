@@ -1,0 +1,17 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+fastapi # A modern, fast (high-performance) web framework for building APIs with Python 3.7+
+
+uvicorn # A lightning-fast ASGI server implementation, using uvloop and httptools
+
+SQLalchemy # The Python SQL Toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL.
+psycopg2-binary # PostgreSQL database adapter for Python
+
+pydantic    # Data validation and settings management using Python type annotations.
+# eg : id should not be negative, email should be valid email format etc.
+
+# The Asynchronous Server Gateway Interface (ASGI) is a calling convention for web servers to forward requests to asynchronous-capable Python frameworks, and applications.
